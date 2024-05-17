@@ -23,6 +23,6 @@ For HTTP 500 error, the following are the common error codes:
 | `type not supported` | When Bypass scan was set up, the protocol type you specified is not supported by this firmware. |
 | `please set bypass params first` | Bypass mode is enabled, but no bypass parameters have been set. |
 | `failure` | An error for all other failures not specified yet. |
-| `device not scan`|  Reason: Gateway is not able to scan the advertising packet from the device. <br>Checks:<br>&nbsp;&nbsp;&nbsp;&nbsp;a) Device MAC address and type (public/random) could be wrong, the default type value is public. <br>&nbsp;&nbsp;&nbsp;&nbsp;b) The default timeout value of connection API is 5000 (ms). Increase the timeout value according to device's advertising interval. It is recommeded to set to 10000 ms for 1 second adv interval, set to 20000 ms for longer adv interval.|
+| `device can not scan`|  Reason: Gateway is not able to scan the advertising packet from the device. <br>Checks:<br>&nbsp;&nbsp;&nbsp;&nbsp;a) Device MAC address and type (public/random) could be wrong, the default type value is public. <br>&nbsp;&nbsp;&nbsp;&nbsp;b) The default timeout value of connection API is 5000 (ms). Increase the timeout value according to device's advertising interval. It is recommeded to set to 10000 ms for 1 second adv interval, set to 20000 ms for longer adv interval.|
 | `host disconnect`| manually disconnect device, will report in connection-state SSE reason field|
 | `authenticate miss key`| crypt data failed using and existing key, will report in connection-state SSE reason field|
