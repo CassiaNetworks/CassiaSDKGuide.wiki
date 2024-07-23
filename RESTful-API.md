@@ -1449,6 +1449,15 @@ GET http://10.10.10.254/gatt/nodes?event=1
 | `sequence` | (Optional): 0 or 1 or 2, 1 adds global sequence number of this session into JSON data of SSE, 2 adds sequence number of the device into JSON data of SSE. Default value is 0. |
 | `timestamp` | (Optional): 0 or 1, 1 adds timestamp into JSON data of SSE. Default value is 0. |
 
+<details><summary>Response Example</summary>
+
+```json
+{"value":"FFFFFFFF","id":"CC:1B:E0:E2:31:C2","handle":19,"dataType":"notification"}
+{"value":"FFFFFFFF","id":"CC:1B:E0:E2:31:C2","timestamp":"2023-07-23 16:00:01.668 CST","handle":19,"dataType":"notification"}
+{"seqNum":1,"value":"FFFFFFFF","id":"CC:1B:E0:E2:31:C2","timestamp":"2023-07-23 16:00:01.668 CST","handle":19,"dataType":"notification"}
+```
+
+</details>
 <br />
 
 ### Get RSSI for BLE Connection (v2.0 and above)
