@@ -1444,6 +1444,11 @@ Container:
 GET http://10.10.10.254/gatt/nodes?event=1
 ```
 
+| Parameter | Description |
+|-----------|-------------|
+| `sequence` | (Optional): 0 or 1 or 2, 1 adds global sequence number of this session into JSON data of SSE, 2 adds sequence number of the device into JSON data of SSE. Default value is 0. |
+| `timestamp` | (Optional): 0 or 1, 1 adds timestamp into JSON data of SSE. Default value is 0. |
+
 <br />
 
 ### Get RSSI for BLE Connection (v2.0 and above)
