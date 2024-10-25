@@ -114,6 +114,19 @@ __[Home](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki)__
 * [Pairing API Usage Introduction](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/Gateway-Pairing-API-Usage-Introduction)
 </details>
 
+<details><summary><strong>MQTT API</strong></summary>
+* [Change Log](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Change-Log)
+* [Overview](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Overview)
+* [Configuration](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Configuration)
+* [API Invocation](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Invocation)
+* [API Convention](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Convention)
+* [Gateway Status](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Gateway-Status)
+* [Heartbeat](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Heartbeat)
+* [BLE API](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-BLE-API)
+* [Error Codes](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Error-Codes)
+* [Sample Code](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Sample-Code)
+</details>
+
 __[Error Messages](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/Error-Messages)__
 
 <details><summary><strong>Device Integrating</strong></summary>
