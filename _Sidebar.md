@@ -95,6 +95,7 @@ __[Home](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki)__
 * [BLE API](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-BLE-API)
 * [Error Codes](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Error-Codes)
 * [Sample Code](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Sample-Code)
+</details>
 
 __[Error Messages](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/Error-Messages)__
 
