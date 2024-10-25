@@ -115,6 +115,7 @@ __[Home](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki)__
 </details>
 
 <details><summary><strong>MQTT API</strong></summary>
+
 * [Change Log](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Change-Log)
 * [Overview](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Overview)
 * [Configuration](https://github.com/CassiaNetworks/CassiaSDKGuide/wiki/MQTT-API-%E2%80%90-Configuration)
