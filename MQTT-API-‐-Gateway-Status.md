@@ -36,7 +36,7 @@ end
   "timestamp": 1678698297028,
   "gateway": "CC:1B:E0:E2:8F:2C",
   "data": {
-    "model":"M1000",
+    "model":"M2000",
     "version":"7.7.161.2401041522",
     "uptime":8721,
     "uplink":"wireless",
@@ -44,7 +44,7 @@ end
     "IMSI": "460000350289866",
     "IMEI": "867297063925923",
     "ICCID": "898600520123F0313872",
-    "RSSI": 21
+    "RSSI": -21
   }
 }
 ```
