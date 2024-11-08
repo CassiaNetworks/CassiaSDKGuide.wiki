@@ -84,8 +84,8 @@ Event Type (evtType) is 0 ~ 4
 |`properties`|advertising type flag，(Connectable、Scannable、Directed、High_Duty、Legacy、Omit_address、TxPower)，default value is 0 (no scannable no connectable)|
 |`channelmap`|advertising channel, default value is 7 (channel 37,38,39)|
 |`interval`|advertising interval, default value is 1000ms |
-|`ad_data`|adv data, maximum length 31 bytes in 2.2.0 (251 bytes in future), optional.  |     		
-|`scan_data`|scan response data, maximum length 31 bytes in 2.2.0 (251 bytes in future), optional |	
+|`ad_data`|adv data, maximum length 251 bytes in 2.2.0, optional.  |     		
+|`scan_data`|scan response data, maximum length 251 bytes in 2.2.0, optional |	
 |`primary_phy`|1M or CODED|
 |`secondary_phy`|1M or CODED, default is 1M.|
 |`random_address`|mandatory, random MAC address|
