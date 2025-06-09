@@ -109,6 +109,10 @@ Stop advertising: 
 
 ##  Return Value：
 200 + OK or 500 + error description
+## Example:
+```shell
+curl -v 'http://127.0.0.1/advertise/ext/stop?chip=0&instance_id=0'
+```
 
 # 3.1 Establish Connection with 2M or CODED PHY
 
