@@ -851,7 +851,9 @@ Message-body: application/json
         "name": "",
         "connectionState": "connected",
         "id": "EF:A3:E6:94:CD:2D",
-        "pairStatus":"paired"
+        "pairStatus":"paired",
+        "rssi":-55,
+        "packetLossRate":24
     }]
 }
 ```
