@@ -88,7 +88,7 @@ Event Type (evtType) is 0 ~ 4
 |`scan_data`|scan response data, maximum length 245 bytes in 2.2.0, optional |	
 |`primary_phy`|1M or CODED|
 |`secondary_phy`|1M or 2M or CODED, default is 1M.|
-|`random_address`|mandatory, random MAC address|
+|`random_address`|optional, random MAC address|
 |`tx_power`|optional, default is 127. Range from -127 ! 127.|
 
 ##  Return Value：
