@@ -87,7 +87,7 @@ Event Type (evtType) is 0 ~ 4
 |`ad_data`|adv data, maximum length 245 bytes in 2.2.0, optional.  |     		
 |`scan_data`|scan response data, maximum length 245 bytes in 2.2.0, optional |	
 |`primary_phy`|1M or CODED|
-|`secondary_phy`|1M or CODED, default is 1M.|
+|`secondary_phy`|1M or 2M or CODED, default is 1M.|
 |`random_address`|mandatory, random MAC address|
 |`tx_power`|optional, default is 127. Range from -127 ! 127.|
 
@@ -105,7 +105,7 @@ Stop advertising: 
 | Parameter | Description |
 |-----------|-------------|
 |`chip`|BLE chip, default is 0|
-|`instance_id`|instance ID (0-7), 0xFF is to stop all. mandatory|
+|`instance_id`|instance ID (0-7). mandatory|
 
 ##  Return Value：
 200 + OK or 500 + error description
