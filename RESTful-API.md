@@ -819,7 +819,7 @@ OK
 </details>
 <br />
 
-### Get the Device List Connected to a Router (AC Managed):
+### Get the Device List Connected to a Router:
 ```
 GET http://{your AC domain}/api/gap/nodes?connection_state=connected&mac=<gateway-mac>
 ```
@@ -1427,8 +1427,8 @@ GET http://10.10.10.254/management/nodes/connection-state
 When a device status is changed from disconnected to connected, or from connected to
 disconnected, you will get a response. For example:
 ```json
-data: {"handle":"CC:1B:E0:E8:0D:F2","connectionState":"connected"}
-data: {"handle":"88:C6:26:92:58:77","connectionState":"disconnected"}
+data: {"handle":"CC:1B:E0:E8:0D:F2","connectionState":"connected","rssi":-60}
+data: {"handle":"88:C6:26:92:58:77","connectionState":"disconnected","rssi":-60,"packetLossRate":64}
 ```
 <br />
 
