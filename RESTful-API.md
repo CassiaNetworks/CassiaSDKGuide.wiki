@@ -1428,7 +1428,7 @@ When a device status is changed from disconnected to connected, or from connecte
 disconnected, you will get a response. For example:
 ```json
 data: {"handle":"CC:1B:E0:E8:0D:F2","connectionState":"connected","rssi":-60}
-data: {"handle":"88:C6:26:92:58:77","connectionState":"disconnected","rssi":-60,"packetLossRate":64}
+data: {"handle":"88:C6:26:92:58:77","connectionState":"disconnected","reason":"host disconnect","rssi":-60,"packetLossRate":64}
 ```
 <br />
 
