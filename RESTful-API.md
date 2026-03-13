@@ -528,7 +528,7 @@ Here are more optional parameters:
 | `filter_duplicates` | (Optional): 0 or 1, 0 to turn off and 1 to turn on; filters duplicated records. Default is 0. >1000 (ms) timer to restart duplicate filter. |
 | `connectable` | (Optional): filter connectable device, which the evtType of scan data is equal 0 or 4. |
 | `report_interval` | (Optional): report scan data based on interval. the value of interval should equal or greater than 1000 (ms). |
-| `timestamp` |  (Optional): 0 or 1， default is 0， 1 adds a timestamp in the scan data, for example: data: {"name":"CASSIA-BEACON-335",**"timestamp":"2021-03-08 10:07:17.723 CST"**,"evtType":0,"rssi":-69,"adData":"02010612094341535349412D424541434F4E2D333335","bdaddrs":[{"bdaddr":"CC:DD:EE:03:00:23","bdaddrType":"random"}]} |
+| `timestamp` |  (Optional): 0 or 1 or 2 or 3, default value is 0. =1 adds a timestamp with timezone in the scan data, for example: **"timestamp":"2021-03-08 10:07:17.723 CST"**, =2 adds a ISO timestamp in the scan data, for example: **"timestamp":"2021-03-08T02:07:17.723Z"**, =3 adds a Unix timestamp by ms in the scan data, for example: **"timestamp":"1615169237723"** |
 | `beacon` | (Optional): 0 or 1, default is 0, 1 add beacon data in the scan data, for example: data: {"name":"(unknown)","beacon":{"type":"iBeacon","UUID":"B9407F30-F5F8-466E-AFF9-25556B57FE6D","minor":10,"major":73,"txPower":-58},"evtType":0,"rssi":-17,"adData":"0201061AFF4C000215B9407F30F5F8466EAFF925556B57FE6D0049000AC5","bdaddrs":[{"bdaddr":"CC:1B:EF:E2:31:C2","bdaddrType":"public"}]}. iBeacon,  Eddystone-EID, Eddystone-UID, Eddystone-TLM, Eddystone-URL are supported. |
 | `chip` | (Optional): 0, 1 or all(supported after version 2.1.1), indicates which chip of the Cassia gateway is used for scan|
 
@@ -546,7 +546,8 @@ filter_value | w/ offset | 2.0.3 | 2.0.3 | 2.0.3
   | multiple values | 2.1.1 | 2.1.1 | 2.1.1
 filter_duplicates | =1 | 1.3 | 2.1.1 | 2.0.3
   | >1000ms | 2.0.3 | 2.1.1 | 2.0.3
-timestamp |   | 2.0.3 | 2.1.1 |  
+timestamp | =0,1  | 2.0.3 | 2.1.1 |  
+  | =2,3 | 2.2.0 | 2.2.0 | 
 connectable |   | 2.1.1 | 2.1.1 | 2.1.1
 report_interval |   | 2.1.0 | 2.1.1 | 2.1.0
 beacon |   | 2.1.1 |   |  
@@ -1451,7 +1452,7 @@ GET http://10.10.10.254/gatt/nodes?event=1
 | Parameter | Description |
 |-----------|-------------|
 | `sequence` | (Optional): 0 or 1 or 2, 1 adds global sequence number of this session into JSON data of SSE, 2 adds notification message sequence number for each device into JSON data of SSE. Default value is 0. |
-| `timestamp` | (Optional): 0 or 1, 1 adds timestamp into JSON data of SSE. Default value is 0. |
+| `timestamp` | (Optional): 0 or 1 or 2 or 3, Default value is 0. =1 adds a timestamp with timezone in JSON data, for example: **"timestamp":"2021-03-08 10:07:17.723 CST"**, =2 adds a ISO timestamp in JSON data, for example: **"timestamp":"2021-03-08T02:07:17.723Z"**, =3 adds a Unix timestamp by ms in JSON data, for example: **"timestamp":"1615169237723"**. =2 and =3 supported from 2.2.0 release. |
 
 <details><summary>Response Example</summary>
 
