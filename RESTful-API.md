@@ -1451,8 +1451,8 @@ GET http://10.10.10.254/gatt/nodes?event=1
 
 | Parameter | Description |
 |-----------|-------------|
-| `sequence` | (Optional): 0 or 1 or 2, 1 adds global sequence number of this session into JSON data of SSE, 2 adds notification message sequence number for each device into JSON data of SSE. Default value is 0. |
-| `timestamp` | (Optional): 0 or 1 or 2 or 3, Default value is 0. =1 adds a timestamp with timezone in JSON data, for example: **"timestamp":"2021-03-08 10:07:17.723 CST"**, =2 adds a ISO timestamp in JSON data, for example: **"timestamp":"2021-03-08T02:07:17.723Z"**, =3 adds a Unix timestamp by ms in JSON data, for example: **"timestamp":"1615169237723"**. =2 and =3 supported from 2.2.0 release. |
+| `sequence` | (Optional): 0 or 1 or 2, 1 adds global sequence number of this session into JSON data of SSE, 2 adds notification message sequence number for each device into JSON data of SSE. Default value is 0. Supported from 2.2.0 release. |
+| `timestamp` | (Optional): 0 or 1 or 2 or 3, Default value is 0. =1 adds a timestamp with timezone in JSON data, for example: **"timestamp":"2021-03-08 10:07:17.723 CST"**, =2 adds a ISO timestamp in JSON data, for example: **"timestamp":"2021-03-08T02:07:17.723Z"**, =3 adds a Unix timestamp by ms in JSON data, for example: **"timestamp":"1615169237723"**. =1 supported from 2.1.1 release, =2 and =3 supported from 2.2.0 release. |
 
 <details><summary>Response Example</summary>
 
