@@ -793,6 +793,46 @@ OK
 </details>
 <br />
 
+Connect with whitelist:
+
+This API is supported in versions released after 2.2.0.
+
+AC Managed:
+```
+POST http://{your AC domain}/api/gap/connection?mac=<gateway-mac>
+```
+Local:
+```
+POST http://{gateway ip}/gap/connection
+```
+Container:
+```
+POST http://10.10.10.254/gap/connection
+```
+
+| Parameter | Description |
+|-----------|-------------|
+| `list`    | waiting list for connecting, MAC address + address type, MAX size is 8 for each. |
+
+other parameter is same as the API of connecting to specific BLE devices.
+
+Here is an example for accessing the gateway from a local network (no "/api" and "mac=<mac>"):
+```
+curl -v -X POST -H "content-type: application/json" -d '{"list":[{"addr":"00:12:6F:5C:C5:FF"},{"addr":"00:12:6F:5C:BF:3C"}],"timeout":"5000"}' 'http://172.16.10.6/gap/connection'
+```
+<details><summary>Response Example</summary>
+
+```
+Status-Line : HTTP/1.1 200 OK/r/n
+Header : (general-header)
+Message-body: application/json
+{"addr":"00:12:6F:5C:C5:FF"}
+```
+
+</details>
+<br />
+
+
 To disconnect:
 
 AC Managed:
