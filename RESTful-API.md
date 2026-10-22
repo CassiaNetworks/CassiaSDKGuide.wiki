@@ -772,10 +772,11 @@ the next connecting request. If connecting multiple devices is needed without se
 | Parameter | Description |
 |-----------|-------------|
 | `type`    | (Optional): the BLE device’s address type, either public or random. Default is public if not specified. |
-| `timeout` | (Optional): in ms, the connection request will timeout if it can’t be finished within this time. The default timeout is 5,000ms. The range of value is 200 ms - 20000 ms. |
+| `timeout` | (Optional): in ms, the connection request will timeout if it can’t be finished within this time. The default timeout is 5,000ms, starting from version 2.3.0.2610221410, The default timeout changes to 8000ms. The range of value is 200 ms - 20000 ms. |
 | `auto`    | (Optional): 0 or 1, indicates whether or not the BLE device will be automatically reconnected after it is disconnected unexpectedly. Return value: 200 for success, 500 for error. The default value is 0 (don't reconnect). (After the BLE connection is reconnected, the user application needs to reconnect the up-layer connections. For example, resubscribe the BLE notifications.) **This parameter is disabled for firmware v1.4.3 and above!** |
 | `discovergatt` | (Optional): 0 or 1 (default) ❖ Value 1 indicates the gateway should use the cached GATT database which was discovered during previous connection. It will save time for service discover API, but maybe the information is not updated. ❖ Value 0 indicates the gateway should not use the cached GATT database. When a user calls the service discover API, the gateway should read the GATT services & characteristics from the BLE device. |
 | `mtu` | (Optional): 0 (default) or 23 ~ 498 ❖ Value 0 indicates the gateway will use an MTU length of 247 during the MTU exchange process with the device. ❖ Value greater than 0 indicates the gateway will use the specified value for the MTU exchange process. This parameter is supported in versions released after March 2025. |
+| `fail_retry_times` | (Optional): The number of reconnection attempts. The default value is 0, starting from version 2.3.0.2610221410, it has been changed to 3. When a connection request receives a connect fail response from cassia bluetooth stack, reconnection will be attempted according to this value. A reconnection is attempted only if the remaining time is sufficient to complete another connection attempt (i.e., more than 1500 ms). No reconnection will be attempted for other types of errors.. |
 
 Here is an example for accessing the gateway from a local network (no "/api" and "mac=<mac>"):
 ```
